@@ -3,7 +3,7 @@
 Convert WKT to GeoJSON geometry and back. One file, no dependencies.
 
 ```sh
-npm install nidabatoolsheikh/wkt-geojson-mini
+npm install github:nidabatoolsheikh/wkt-geojson-mini
 ```
 
 ```js

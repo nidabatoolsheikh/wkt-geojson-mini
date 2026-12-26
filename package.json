@@ -1,0 +1,27 @@
+{
+  "name": "wkt-geojson-mini",
+  "version": "1.0.0",
+  "description": "Convert WKT to GeoJSON geometry and back.",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "gis",
+    "geo",
+    "geojson",
+    "maps",
+    "wkt",
+    "ewkt",
+    "postgis",
+    "converter"
+  ],
+  "author": "nidabatoolsheikh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nidabatoolsheikh/wkt-geojson-mini.git"
+  },
+  "homepage": "https://github.com/nidabatoolsheikh/wkt-geojson-mini#readme",
+  "bugs": "https://github.com/nidabatoolsheikh/wkt-geojson-mini/issues"
+}
